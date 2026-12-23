@@ -605,7 +605,7 @@
     },
     "store_availability": {
       "pick_up_time": {
-        "twenty_four_hours": "Butikken er stengt frem til 04.01, ordre kan hentes fra da"
+        "twenty_four_hours": "Butikken er stengt frem til 04.01, ordre kan hentes da ved mottatt hentemelding"
       }
     }
   }
