@@ -602,6 +602,11 @@
       "shipping": {
         "shipping_method_title": "Fraktmetode: Velg \"henting\" øverst på siden hvis du ønsker å hente i vår butikk"
       }
+    },
+    "store_availability": {
+      "pick_up_time": {
+        "twenty_four_hours": "Alle nettordre blir sendt 04.01"
+      }
     }
   }
 }
